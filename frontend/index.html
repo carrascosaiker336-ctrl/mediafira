@@ -1,154 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MediaFeria conecta feriantes, organizadores y ayuntamientos.">
-  <meta name="theme-color" content="#16213e">
-  <title>MediaFeria | Inicio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MediaFeria conecta feriantes, organizadores y ayuntamientos para hacer más sencilla cada feria.">
+  <meta name="theme-color" content="#101c31">
+  <title>MediaFeria | Donde empieza cada feria</title>
   <link rel="icon" type="image/png" href="/assets/images/mediaferia-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/home.css">
 </head>
 <body>
-  <div class="home-shell">
-    <header class="home-header">
-      <a class="brand" href="/index.html" aria-label="MediaFeria, inicio">
-        <img src="/assets/images/mediaferia-logo.png" alt="" class="brand-logo">
-        <span class="brand-name">media<em>feria</em></span>
-      </a>
-      <nav class="home-nav" aria-label="Navegación principal">
-        <a href="#plataforma">La plataforma</a>
-        <a href="#perfiles">Perfiles</a>
-      </nav>
-      <div class="header-actions">
-        <a class="button button--quiet" href="/pages/login.html">Iniciar sesión</a>
-        <a class="button button--primary" href="/pages/registro.html">Crear cuenta</a>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero" id="plataforma">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/index.html" aria-label="MediaFeria, inicio"><img src="/assets/images/mediaferia-logo.png" alt="" width="42" height="42"><span>media<em>feria</em></span></a>
+      <nav class="site-nav" aria-label="Navegación principal"><a href="#como-funciona">Cómo funciona</a><a href="#para-quien">Para quién</a><a href="/pages/documentacion.html">Guía</a></nav>
+      <div class="header-actions"><a class="text-action" href="/pages/login.html">Iniciar sesión</a><a class="button button-gold" href="/pages/registro.html">Crear cuenta <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow"><span aria-hidden="true"></span> FERIAS LOCALES, MÁS CONECTADAS</p>
-          <h1>Todo lo que hace grande a una feria, <em>en un mismo lugar.</em></h1>
-          <p class="hero-description">
-            MediaFeria reúne a feriantes, organizadores y ayuntamientos para
-            facilitar la gestión y dar vida a cada encuentro.
-          </p>
-          <div class="hero-actions">
-            <a class="button button--primary button--large" href="/pages/registro.html">Únete a MediaFeria</a>
-            <a class="button button--outline button--large" href="/pages/login.html">Ya tengo una cuenta</a>
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> LA FERIA, MEJOR CONECTADA</p>
+          <h1 id="hero-title">Cada gran feria <em>empieza aquí.</em></h1>
+          <p class="hero-lead">Un espacio para quienes hacen posible cada encuentro. Organiza, participa y mantén todo en movimiento desde un mismo lugar.</p>
+          <div class="hero-actions"><a class="button button-gold button-large" href="/pages/registro.html">Empieza con MediaFeria <span aria-hidden="true">↗</span></a><a class="button button-ghost button-large" href="#como-funciona">Descubre cómo funciona <span aria-hidden="true">↓</span></a></div>
+          <div class="hero-footnote"><span aria-hidden="true">✦</span> Un punto de encuentro para organizadores, ayuntamientos y feriantes.</div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-orbit visual-orbit-one"></div><div class="visual-orbit visual-orbit-two"></div><div class="visual-star visual-star-one">✦</div><div class="visual-star visual-star-two">✧</div>
+          <div class="visual-label">TU FERIA, EN ORDEN</div>
+          <div class="preview-window">
+            <div class="preview-top"><span class="preview-logo">mf<span>.</span></span><span class="preview-menu">VISIÓN GENERAL <span class="preview-dots">•••</span></span></div>
+            <div class="preview-body">
+              <div class="preview-heading"><span>Mi espacio</span><strong>Todo listo para la próxima feria.</strong></div>
+              <div class="preview-feature"><span class="preview-feature-icon">✧</span><div><small>FERIAS</small><strong>Organiza cada detalle</strong><span>Fechas, espacios y participantes</span></div><b>↗</b></div>
+              <div class="preview-row"><span class="preview-row-icon">◎</span><div><strong>Solicitudes</strong><small>Todo bajo control</small></div><span class="preview-pill">Gestionar</span></div>
+              <div class="preview-row"><span class="preview-row-icon">↗</span><div><strong>Conversaciones</strong><small>Siempre en contacto</small></div><span class="preview-arrow">→</span></div>
+            </div>
           </div>
-          <p class="hero-note">Elige tu perfil durante el registro y accede a tu espacio de trabajo.</p>
+          <div class="floating-tag"><span>✦</span> Hecho para encontrarnos</div>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="art-glow"></div>
-          <div class="art-card art-card--back">
-            <span class="art-mark">MF</span>
-            <span class="art-line art-line--wide"></span>
-            <span class="art-line"></span>
-          </div>
-          <div class="art-card art-card--front">
-            <span class="art-caption">MEDIAFERIA</span>
-            <span class="art-title">La feria<br>es de todos.</span>
-            <span class="art-stamp">♥</span>
-            <span class="art-footer">COMUNIDAD · CULTURA · COMERCIO</span>
-          </div>
-          <span class="art-spark art-spark--one">✦</span>
-          <span class="art-spark art-spark--two">✳</span>
-        </div>
-      </section>
-
-      <section class="stats-strip" aria-label="Estadísticas de la plataforma">
-        <article class="stat-item">
-          <strong>4.8/5</strong>
-          <span>Experiencia de uso</span>
-        </article>
-        <article class="stat-item">
-          <strong>+120</strong>
-          <span>Ferias gestionadas</span>
-        </article>
-        <article class="stat-item">
-          <strong>3 perfiles</strong>
-          <span>Organización clara</span>
-        </article>
-        <article class="stat-item">
-          <strong>24/7</strong>
-          <span>Seguimiento online</span>
-        </article>
-      </section>
-
-      <section class="feature-showcase" aria-labelledby="feature-title">
-        <div class="section-heading section-heading--left">
-          <p class="eyebrow">TODO EN UN MISMO LUGAR</p>
-          <h2 id="feature-title">Una plataforma hecha para mover la feria sin fricción.</h2>
-        </div>
-
-        <div class="feature-showcase__grid">
-          <article class="showcase-card showcase-card--primary">
-            <span class="showcase-icon" aria-hidden="true">01</span>
-            <h3>Publica tu feria</h3>
-            <p>Configura ubicaciones, fechas, espacios y precios con una sola vista clara y visual.</p>
-          </article>
-          <article class="showcase-card">
-            <span class="showcase-icon" aria-hidden="true">02</span>
-            <h3>Gestiona solicitudes</h3>
-            <p>Revisa inscripciones, aprueba participantes y comunica cambios sin salir del panel.</p>
-          </article>
-          <article class="showcase-card">
-            <span class="showcase-icon" aria-hidden="true">03</span>
-            <h3>Completa pagos</h3>
-            <p>El feriante puede pagar desde Stripe con una experiencia segura y directa.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="roles-section" id="perfiles" aria-labelledby="roles-title">
-        <div class="section-heading">
-          <p class="eyebrow">UN ESPACIO PARA CADA PERSONA</p>
-          <h2 id="roles-title">¿Cómo participas en la feria?</h2>
-          <p>Selecciona tu perfil al registrarte. Verás el panel adecuado al iniciar sesión.</p>
-        </div>
-
-        <div class="role-grid">
-          <article class="role-card role-card--organizer">
-            <span class="role-number">01</span>
-            <h3>Organizador</h3>
-            <p>Coordina ferias, fechas, espacios y solicitudes desde un mismo panel.</p>
-          </article>
-          <article class="role-card role-card--council">
-            <span class="role-number">02</span>
-            <h3>Ayuntamiento</h3>
-            <p>Consulta la actividad y la programación de las ferias municipales.</p>
-          </article>
-          <article class="role-card role-card--vendor">
-            <span class="role-number">03</span>
-            <h3>Feriante</h3>
-            <p>Haz seguimiento de tus solicitudes, documentación y pagos.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="closing-banner">
-        <div>
-          <p class="eyebrow">EMPIEZA AQUÍ</p>
-          <h2>Tu próxima feria empieza con una cuenta.</h2>
-        </div>
-        <a class="button button--light" href="/pages/registro.html">Crear mi cuenta <span aria-hidden="true">→</span></a>
-      </section>
-    </main>
-
-    <footer class="home-footer">
-      <a class="brand brand--footer" href="/index.html" aria-label="MediaFeria, inicio">
-        <img src="/assets/images/mediaferia-logo.png" alt="" class="brand-logo">
-        <span class="brand-name">media<em>feria</em></span>
-      </a>
-      <span>Conectando la comunidad de las ferias.</span>
-      <a href="/pages/login.html">Acceder a mi cuenta</a>
-    </footer>
-  </div>
+      </div>
+      <div class="hero-bottom"><span>MEDIAFERIA · FERIAS CON FUTURO</span><span>DESLIZA PARA DESCUBRIR <span aria-hidden="true">↓</span></span></div>
+    </section>
+    <section class="intro-band" aria-label="Qué es MediaFeria"><div class="intro-band-inner"><span class="intro-mark" aria-hidden="true">✦</span><p>Menos gestiones dispersas.<br><strong>Más tiempo para vivir la feria.</strong></p><span class="intro-small">UNA PLATAFORMA.<br>TODAS LAS PERSONAS.</span></div></section>
+    <section class="section process-section" id="como-funciona" aria-labelledby="process-title">
+      <div class="section-intro"><div><p class="eyebrow"><span class="eyebrow-line"></span> TODO CONECTADO</p><h2 id="process-title">De la idea al encuentro, <em>sin perder el hilo.</em></h2></div><p>Una forma más clara de coordinar lo que ocurre antes, durante y después de cada feria.</p></div>
+      <div class="process-grid">
+        <article class="process-card process-card-featured"><span class="card-index">01 / PUBLICA</span><div class="process-illustration" aria-hidden="true"><div class="illustration-ticket"><span>MEDIAFERIA</span><strong>Tu próxima<br>feria</strong><i>✦</i></div></div><div><h3>Dale forma a tu feria</h3><p>Reúne la información del evento, sus fechas y sus espacios en un lugar fácil de consultar.</p></div><span class="card-corner" aria-hidden="true">↗</span></article>
+        <article class="process-card"><span class="card-index">02 / COORDINA</span><div class="process-symbol" aria-hidden="true"><span>◯</span><span>◯</span><span>◯</span></div><div><h3>Cada solicitud en su sitio</h3><p>Revisa inscripciones y sigue el estado de cada participación con claridad.</p></div><span class="card-corner" aria-hidden="true">↗</span></article>
+        <article class="process-card"><span class="card-index">03 / CONECTA</span><div class="process-symbol process-symbol-chat" aria-hidden="true">↗<span>✦</span></div><div><h3>La conversación continúa</h3><p>Mensajes, documentación y pagos acompañan el proceso hasta el día de la feria.</p></div><span class="card-corner" aria-hidden="true">↗</span></article>
+      </div>
+    </section>
+    <section class="roles-section" id="para-quien" aria-labelledby="roles-title"><div class="section roles-inner"><div class="roles-heading"><p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> UNA FERIA, MUCHAS MIRADAS</p><h2 id="roles-title">Hay un lugar<br>para <em>ti.</em></h2><p>Cada perfil encuentra las herramientas que necesita para participar con confianza.</p><a class="button button-gold" href="/pages/registro.html">Elige tu perfil <span aria-hidden="true">↗</span></a></div><div class="roles-list"><article><span>01</span><div><h3>Organizador</h3><p>Diseña ferias, gestiona espacios y acompaña cada solicitud.</p></div><b aria-hidden="true">↗</b></article><article><span>02</span><div><h3>Ayuntamiento</h3><p>Consulta y supervisa las ferias vinculadas a tu municipio.</p></div><b aria-hidden="true">↗</b></article><article><span>03</span><div><h3>Feriante</h3><p>Descubre oportunidades y sigue tus inscripciones y pagos.</p></div><b aria-hidden="true">↗</b></article></div></div></section>
+    <section class="closing-section section"><div class="closing-art" aria-hidden="true"><div class="closing-ring"></div><span>✦</span></div><div class="closing-copy"><p class="eyebrow"><span class="eyebrow-line"></span> EL SIGUIENTE PASO</p><h2>La próxima feria<br><em>nos espera.</em></h2><p>Crea tu cuenta y encuentra tu lugar en MediaFeria.</p><a class="button button-dark button-large" href="/pages/registro.html">Crear mi cuenta <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-main"><a class="brand brand-footer" href="/index.html"><img src="/assets/images/mediaferia-logo.png" alt="" width="42" height="42"><span>media<em>feria</em></span></a><p>Las mejores ferias se construyen entre todos.</p><nav aria-label="Enlaces del pie de página"><a href="/pages/documentacion.html">Guía</a><a href="/pages/login.html">Acceder</a><a href="/pages/registro.html">Crear cuenta</a></nav></div><div class="footer-bottom"><span>© MediaFeria</span><span>HECHO PARA ENCONTRARNOS ✦</span></div></footer>
 </body>
 </html>
